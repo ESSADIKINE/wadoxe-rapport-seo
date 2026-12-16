@@ -70,6 +70,15 @@ footer{margin:32px 0 0;background:var(--ink);color:#e9e2da;font-size:13px;paddin
 @media(max-width:820px){.hero{grid-template-columns:minmax(0,1fr)}.steps li{grid-template-columns:minmax(0,1fr);gap:2px}section{padding:16px}}
 @media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mut)}.stack td:empty{display:none}}
 .obj{border:2px solid var(--or);background:#fffaf3}
+.kpi{grid-template-columns:repeat(4,minmax(0,1fr));margin-top:20px}
+.kpi b{font-size:clamp(22px,2.6vw,28px)}
+@media(max-width:900px){.kpi{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.chart svg{display:block;width:100%;min-width:600px;height:auto;margin:8px 0 14px}
+.chart .gl{stroke:var(--line);stroke-width:1}.chart .ax{fill:var(--mut);font-size:12px;font-variant-numeric:tabular-nums}
+.chart .ck{stroke:var(--line2);stroke-dasharray:3 4}.chart .bs{stroke:var(--old,#b9aea3);stroke-width:2;stroke-dasharray:6 5}
+.chart .bd{fill:var(--or);fill-opacity:.15;stroke:none}.chart .ln{fill:none;stroke:var(--or);stroke-width:2.5;stroke-linejoin:round}
+.chart .dt{fill:var(--or);stroke:#fff;stroke-width:2}.chart .dt:hover{r:7}
+.chart .lb{fill:var(--mut);font-size:12px;font-weight:600}.chart .lbo{fill:var(--or-dark);font-weight:800}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
@@ -80,11 +89,21 @@ footer{margin:32px 0 0;background:var(--ink);color:#e9e2da;font-size:13px;paddin
 <p class="date">Rapport du 16 décembre 2026 · boutique wadoxe.com</p>
 <h1>267 fiches produits réécrites et en ligne, en français et en arabe, sans un seul mot faux</h1>
 <p class="lead">Les anciennes fiches décrivaient le produit sans viser ce que les Marocains tapent sur Google, contenaient des erreurs et répétaient les mêmes phrases d'un produit à l'autre. Les nouvelles placent le bon mot-clé, donnent des chiffres vérifiés, répondent aux questions et poussent à commander. Les 267 fiches sont en ligne : les 140 premières, puis les 127 suivantes (lots 8 à 14) le 16 décembre.</p>
+<div class="big kpi">
+<div><b><em>267</em> / 267</b><span>fiches réécrites et en ligne (FR + AR)</span></div>
+<div><b>10 <em>jours</em></b><span>depuis le début, 7 → 16 déc. 2026 · environ 35 h de travail actif</span></div>
+<div><b>1,6 → <em>3,1</em></b><span>mot-clé marocain placé, sur 4 endroits clés</span></div>
+<div><b>48,8 % → <em>0,9 %</em></b><span>phrases copiées d'un autre produit</span></div>
+<div><b>144 → <em>0</em></b><span>mots faux ou interdits (1 alerte restante = faux positif)</span></div>
+<div><b>281 → <em>580</em></b><span>mots par texte arabe (FR : 353 → 761)</span></div>
+<div><b>1 317</b><span>clics Google en 28 jours avant le chantier, sur ces 267 fiches (53 552 affichages)</span></div>
+<div><b>≈ <em>2 696</em></b><span>clics par 28 jours prévus vers mars 2027 (fourchette 1 889 à 3 716)</span></div>
+</div>
 </div>
 </div>
 
 <nav><div class="w">
-<a href="#objectif">Objectif</a><a href="#pourquoi">Pourquoi</a><a href="#fait">Ce qui a été fait</a><a href="#seo">Refonte SEO</a><a href="#contenu">Contenu</a><a href="#comparaison">Comparaison</a><a href="comparaison/index.html">Avant / après (267 pages)</a><a href="#exemples">Exemples</a><a href="#problemes">Problèmes</a><a href="#revoir">À revoir</a><a href="#attente">6 dernières fiches</a><a href="#suite">Suite</a>
+<a href="#objectif">Objectif</a><a href="#prevision">Prévision</a><a href="#pourquoi">Pourquoi</a><a href="#fait">Ce qui a été fait</a><a href="#seo">Refonte SEO</a><a href="#contenu">Contenu</a><a href="#comparaison">Comparaison</a><a href="comparaison/index.html">Avant / après (267 pages)</a><a href="#exemples">Exemples</a><a href="#problemes">Problèmes</a><a href="#revoir">À revoir</a><a href="#attente">6 dernières fiches</a><a href="#suite">Suite</a>
 </div></nav>
 
 <main class="w">
@@ -102,6 +121,31 @@ footer{margin:32px 0 0;background:var(--ink);color:#e9e2da;font-size:13px;paddin
 </ul>
 </div>
 <p class="note">Comment on saura si c'est gagné : clics et positions Google mesurés dans Search Console à 4 et 8 semaines, comparés à la mesure du 15 décembre 2026.</p>
+</section>
+
+<section id="prevision">
+<h2>Prévision : de 1 317 à environ 2 696 clics Google par 28 jours</h2>
+<p>Clics Google par 28 jours sur les 267 fiches réécrites. Point de départ mesuré dans Search Console (14 nov. au 12 déc. 2026). La courbe orange est l'estimation attendue, la zone claire va du scénario prudent au scénario ambitieux.</p>
+<div class="scroll chart"><svg viewBox="0 0 760 300" role="img" aria-label="Prévision des clics Google par 28 jours sur les 267 fiches, de décembre 2026 à mars 2027">
+<line x1="64" x2="640" y1="256.0" y2="256.0" class="gl"/><text x="56" y="260.0" text-anchor="end" class="ax">0</text><line x1="64" x2="640" y1="197.0" y2="197.0" class="gl"/><text x="56" y="201.0" text-anchor="end" class="ax">1 000</text><line x1="64" x2="640" y1="138.0" y2="138.0" class="gl"/><text x="56" y="142.0" text-anchor="end" class="ax">2 000</text><line x1="64" x2="640" y1="79.0" y2="79.0" class="gl"/><text x="56" y="83.0" text-anchor="end" class="ax">3 000</text><line x1="64" x2="640" y1="20.0" y2="20.0" class="gl"/><text x="56" y="24.0" text-anchor="end" class="ax">4 000</text><text x="64.0" y="276" text-anchor="middle" class="ax">15 déc.</text><text x="160.0" y="276" text-anchor="middle" class="ax">29 déc.</text><text x="256.0" y="276" text-anchor="middle" class="ax">12 janv.</text><text x="352.0" y="276" text-anchor="middle" class="ax">26 janv.</text><text x="448.0" y="276" text-anchor="middle" class="ax">9 févr.</text><text x="544.0" y="276" text-anchor="middle" class="ax">23 févr.</text><text x="640.0" y="276" text-anchor="middle" class="ax">9 mars</text><line x1="256.0" x2="256.0" y1="20" y2="256" class="ck"/><text x="260.0" y="32" class="ax">mesure 4 sem.</text><line x1="448.0" x2="448.0" y1="20" y2="256" class="ck"/><text x="452.0" y="32" class="ax">mesure 8 sem.</text>
+<line x1="64" x2="640" y1="178.3" y2="178.3" class="bs"/>
+<polygon points="64.0,178.3 160.0,164.1 256.0,135.8 352.0,107.5 448.0,79.2 544.0,55.2 640.0,36.8 640.0,144.5 544.0,148.9 448.0,154.7 352.0,161.4 256.0,168.2 160.0,174.9 64.0,178.3" class="bd"/>
+<polyline points="64.0,178.3 160.0,170.2 256.0,153.9 352.0,137.6 448.0,121.3 544.0,107.5 640.0,96.9" class="ln"/>
+<circle cx="64.0" cy="178.3" r="5" class="dt"><title>15 déc. : ≈ 1 317 clics / 28 j (de 1 317 à 1 317)</title></circle><circle cx="160.0" cy="170.2" r="5" class="dt"><title>29 déc. : ≈ 1 455 clics / 28 j (de 1 374 à 1 557)</title></circle><circle cx="256.0" cy="153.9" r="5" class="dt"><title>12 janv. : ≈ 1 731 clics / 28 j (de 1 489 à 2 037)</title></circle><circle cx="352.0" cy="137.6" r="5" class="dt"><title>26 janv. : ≈ 2 006 clics / 28 j (de 1 603 à 2 516)</title></circle><circle cx="448.0" cy="121.3" r="5" class="dt"><title>9 févr. : ≈ 2 282 clics / 28 j (de 1 717 à 2 996)</title></circle><circle cx="544.0" cy="107.5" r="5" class="dt"><title>23 févr. : ≈ 2 517 clics / 28 j (de 1 815 à 3 404)</title></circle><circle cx="640.0" cy="96.9" r="5" class="dt"><title>9 mars : ≈ 2 696 clics / 28 j (de 1 889 à 3 716)</title></circle>
+<text x="648" y="40.8" class="lb">ambitieux 3 716</text>
+<text x="648" y="100.9" class="lb lbo">attendu 2 696</text>
+<text x="648" y="148.5" class="lb">prudent 1 889</text>
+<text x="648" y="182.3" class="lb">avant 1 317</text>
+</svg></div>
+<div class="scroll"><table class="stack">
+<thead><tr><th>Scénario</th><th>Hypothèse</th><th>Clics / 28 j vers mars 2027</th><th>Affichages / 28 j</th></tr></thead>
+<tbody>
+<tr><td>Avant (mesuré)</td><td>Position moyenne 6,5, taux de clic 2,5 %</td><td>1 317</td><td>53 552</td></tr>
+<tr><td>Prudent</td><td>On gagne 1 place sur les recherches déjà vues, +10 % d'affichages</td><td>1 889 (×1,4)</td><td>58 907</td></tr>
+<tr><td><b>Attendu</b></td><td>On gagne 2 places, +20 % d'affichages grâce aux nouveaux mots-clés</td><td><b>2 696</b> (×2,0)</td><td>64 262</td></tr>
+<tr><td>Ambitieux</td><td>On gagne 3 places, +35 % d'affichages (mots-clés couverts : +40 % mesuré)</td><td>3 716 (×2,8)</td><td>72 295</td></tr>
+</tbody></table></div>
+<p class="note">Méthode : chaque recherche réelle (3 801 couples page + requête de Search Console) reçoit le taux de clic de sa nouvelle position, calé sur le taux de clic réel du site. Google met en général 4 à 12 semaines à relire et reclasser les pages : la courbe monte donc progressivement. C'est une estimation, pas une garantie ; les vraies mesures à 4 et 8 semaines la remplaceront.</p>
 </section>
 
 <section id="pourquoi">
